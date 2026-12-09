@@ -1,0 +1,11 @@
+{
+  "name": "Leigh Williams Design",
+  "short_name": "LWD",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#f1e7d7",
+  "background_color": "#f1e7d7",
+  "display": "browser"
+}
